@@ -1,4 +1,5 @@
 # awesome-tokenomics-trends
+- [tokenomics](https://github.com/z99wE/tokenomics-plugin) - Gamification and token-budget tracking plugin for AI agent CLIs (Hermes, Antigravity, Claude Code): streaks, achievements, cost dashboards.
 Awesome Aspects of Tokenomics
 
 ## Dynamic Token Adoption
